@@ -12,10 +12,7 @@
   "":" Maximum distance away from center that pieces can spawn.",
   "":" Horizontal cannot be bigger than 128 or else pieces gets cutoff. If terrain adaption is present and set to not `none`, max horizontal is 116.",
   "":" Vertical is limited to the dimension's height. 258 is a good default.",
-  "max_distance_from_center":  {
-    "horizontal": 116,
-    "vertical": 256
-  },
+  "max_distance_from_center": 80,
 
   "":"The biome tag to use for what biomes that this structure can spawn in",
   "biomes": "#lastsign:has_structure/prueba",
